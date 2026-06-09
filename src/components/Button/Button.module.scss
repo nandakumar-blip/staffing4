@@ -1,0 +1,107 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  border-radius: var(--radius-full);
+  transition: background var(--transition), color var(--transition), border-color var(--transition),
+    transform var(--transition), box-shadow var(--transition);
+  white-space: nowrap;
+  cursor: pointer;
+  text-decoration: none;
+  border: 2px solid transparent;
+
+  &:hover {
+    transform: translateY(-1px);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+
+/* Variants */
+.primary {
+  background: var(--color-blue);
+  color: #ffffff;
+  border-color: var(--color-blue);
+  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
+
+  &:hover {
+    background: var(--color-blue-hover);
+    border-color: var(--color-blue-hover);
+    box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
+  }
+}
+
+.secondary {
+  background: rgba(59, 130, 246, 0.1);
+  color: var(--color-blue);
+  border-color: transparent;
+
+  &:hover {
+    background: rgba(59, 130, 246, 0.18);
+  }
+}
+
+.outline {
+  background: transparent;
+  color: var(--text-primary);
+  border-color: var(--border);
+
+  &:hover {
+    border-color: var(--color-blue);
+    color: var(--color-blue);
+  }
+}
+
+.ghost {
+  background: transparent;
+  color: var(--text-secondary);
+  border-color: transparent;
+
+  &:hover {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+  }
+}
+
+.amber {
+  background: var(--color-amber);
+  color: var(--color-navy);
+  border-color: var(--color-amber);
+  box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+
+  &:hover {
+    background: var(--color-amber-hover);
+    border-color: var(--color-amber-hover);
+    box-shadow: 0 6px 20px rgba(245, 158, 11, 0.4);
+  }
+}
+
+/* Sizes */
+.sm {
+  padding: 0.4rem 1rem;
+  font-size: 0.8rem;
+}
+
+.md {
+  padding: 0.625rem 1.5rem;
+  font-size: 0.9rem;
+}
+
+.lg {
+  padding: 0.875rem 2rem;
+  font-size: 1rem;
+}
+
+.fullWidth {
+  width: 100%;
+}
